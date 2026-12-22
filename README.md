@@ -13,8 +13,6 @@
   <a href="mailto:wael.eskeif1@hsbi.de"><img src="https://img.shields.io/badge/Email-wael.eskeif1%40hsbi.de-B8963E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
-
 ## About
 
 I design, deploy and evaluate AI systems, from the model to the platform it runs on.
@@ -29,40 +27,58 @@ agentic tooling, and reliable, reproducible deployments.
 - **Applied machine learning.** Model development and evaluation on financial time series (bachelor's thesis on gold-market forecasting).
 - **Full-stack engineering.** TypeScript and Next.js applications, from architecture to deployment on serverless cloud infrastructure.
 
-## Experience
-
-| Period | Role | Organisation |
-| --- | --- | --- |
-| Apr 2026 – today | Machine Learning Operations (MLOps) | Finanz Informatik |
-| Aug 2025 – Jan 2026 | Bachelor's Thesis Researcher, Computer Science | Hochschule Bielefeld |
-| Mar 2025 – Aug 2025 | Software Engineering Intern | Smartsquare |
-| Oct 2023 – Mar 2025 | Teaching Assistant, Algorithms &amp; Data Structures; Object-Oriented Programming | Hochschule Bielefeld |
-
-## Selected projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [**bobi**](https://github.com/weski17/bobi) | On-premise AI development partner: an agent with modes, approvals, checkpoints, MCP and COBOL/mainframe tools. Your code, your models, your network. | TypeScript |
-| [**tradingsystem**](https://github.com/weski17/tradingsystem) | Bachelor's thesis: ML-based automated trading system for the gold market (XGBoost, 15-minute intraday, risk management). | Python · LaTeX |
-| [**skin-cancer-ai**](https://github.com/weski17/skin-cancer-ai) | CNNs that classify skin lesions (HAM10000, 7 classes) with TensorFlow. Student project, not a medical device. | Python · TensorFlow |
-| [**eyeTrack**](https://github.com/weski17/eyeTrack) | Real-time object tracking in camera video: background subtraction, single- and multi-object tracking, and a small motion game. | C++ · OpenCV |
-| [**Image-processing**](https://github.com/weski17/Image-processing) | Histogram analysis, edge and circle detection, and hand skeletonization. | Python · OpenCV |
-
 ## Tech stack
 
 **AI &amp; MLOps**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,pandas,numpy,kubernetes,docker" alt="AI and MLOps" />
+<p>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" title="Python"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch&theme=light"><img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="Pytorch" title="Pytorch"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow&theme=light"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48" alt="Tensorflow" title="Tensorflow"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sklearn&theme=light"><img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn" title="scikit-learn"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=opencv&theme=light"><img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="Opencv" title="Opencv"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/pandas-light.svg"><img src="assets/icons/pandas-dark.svg" width="48" height="48" alt="Pandas" title="Pandas"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/numpy-light.svg"><img src="assets/icons/numpy-dark.svg" width="48" height="48" alt="Numpy" title="Numpy"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kubernetes&theme=light"><img src="https://skillicons.dev/icons?i=kubernetes" width="48" height="48" alt="Kubernetes" title="Kubernetes"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker&theme=light"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker"></picture>
+</p>
 
-LLMs · RAG · MCP · Agentic AI · Helm · XGBoost · LightGBM · Optuna
+<sub>LLMs · RAG · MCP · Agentic AI · Helm · XGBoost · LightGBM · Optuna</sub>
 
 **Languages &amp; Web**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,cpp,c,nextjs,react,vue,nuxt,tailwind,html,css" alt="Languages and web" />
+<p>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js&theme=light"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java&theme=light"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" title="Java"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin&theme=light"><img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" title="Kotlin"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp&theme=light"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" title="C++"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c&theme=light"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" title="C"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs&theme=light"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vue&theme=light"><img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="Vue.js" title="Vue.js"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nuxt&theme=light"><img src="https://skillicons.dev/icons?i=nuxt" width="48" height="48" alt="Nuxt" title="Nuxt"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tailwind&theme=light"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html&theme=light"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=css&theme=light"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS"></picture>
+</p>
 
 **Backend, Data &amp; Cloud**
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql,supabase,oracle,aws,azure,jenkins,grafana,git,github,linux" alt="Backend, data and cloud" />
+<p>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi&theme=light"><img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" title="FastAPI"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql&theme=light"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=supabase&theme=light"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" title="Supabase"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/oracle-light.svg"><img src="assets/icons/oracle-dark.svg" width="48" height="48" alt="Oracle" title="Oracle"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=light"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" title="AWS"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=azure&theme=light"><img src="https://skillicons.dev/icons?i=azure" width="48" height="48" alt="Azure" title="Azure"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=jenkins&theme=light"><img src="https://skillicons.dev/icons?i=jenkins" width="48" height="48" alt="Jenkins" title="Jenkins"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=grafana&theme=light"><img src="https://skillicons.dev/icons?i=grafana" width="48" height="48" alt="Grafana" title="Grafana"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git&theme=light"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=github&theme=light"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="Github" title="Github"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux&theme=light"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux"></picture>
+</p>
 
 ---
 
