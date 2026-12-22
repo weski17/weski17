@@ -5,7 +5,7 @@
 <h3 align="center">AI &amp; Software Engineer &nbsp;|&nbsp; MLOps, AI Agents &amp; RAG Systems</h3>
 
 <p align="center">
-  B.Sc. Computer Science · Hochschule Bielefeld &nbsp;·&nbsp; MLOps at Finanz Informatik &nbsp;·&nbsp; Germany
+  B.Sc. Computer Science · Bielefeld University of Applied Sciences and Arts (HSBI) &nbsp;·&nbsp; MLOps at Finanz Informatik &nbsp;·&nbsp; Germany
 </p>
 
 <p align="center">
