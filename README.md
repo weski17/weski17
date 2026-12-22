@@ -1,217 +1,86 @@
-<h1 align="center">Hi 👋, I'm Wael Eskeif</h1>
-<h3 align="center">A Backend and Frontend Developer from Germany</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=weski17&label=Profile%20views&color=0e75b6&style=flat" alt="weski17" />
+  <img src="assets/banner.png" alt="Wael Eskeif – AI & Software Engineer" width="100%" />
 </p>
 
-<p align="center">🌱 I'm currently learning <strong>Blockchain Smart Contracts</strong></p>
+<p align="center">
+  AI &amp; Software Engineer · Student at Hochschule Bielefeld (HSBI) · Minden, Germany
+</p>
 
-<p align="center">📫 How to reach me: <strong>wael.eskeif1@hsbi.de</strong></p>
+<p align="center">
+  I build AI systems and the software around them: from computer vision and machine learning<br/>
+  to agentic developer tools, backends and web frontends.
+</p>
 
-<h3 align="center">Operating Systems:</h3>
-<table align="center">
-  <tr>
-    <th>Linux</th>
-    <th>Ubuntu</th>
-    <th>Kali</th>
-    <th>Windows</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" width="55" height="55"/></td>
-    <td align="center"><img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" width="55" height="55"/></td>
-    <td align="center"><img src="https://github.com/canaleal/devicon/blob/new-icon-kali-linux/icons/kalilinux/kalilinux-original-wordmark.svg" width="55" height="55"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" width="55" height="55"/></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="mailto:wael.eskeif1@hsbi.de"><img src="https://img.shields.io/badge/Email-wael.eskeif1%40hsbi.de-2F4A3A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=weski17&label=Profile%20views&color=B8963E&style=flat-square" alt="Profile views" />
+</p>
 
-<h3 align="center">Frontend Development:</h3>
-<table align="center">
-  <tr>
-    <th>HTML</th>
-    <th>CSS</th>
-    <th>JavaScript</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="55" height="55"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="55" height="55"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="55" height="55"/>
-    </td>
-  </tr>
-  <tr>
-    <th>Vue.js</th>
-    <th>React</th>
-    <th>Nuxt3</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="55" height="55"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="55" height="55"/>
-    </td>
-    <td align="center">
-      <img src="icons/nuxt.svg" width="55" height="55"/>
-    </td>
-  </tr>
-  <tr>
-    <th>Vuetify</th>
-    <th>Tailwind CSS</th>
-    <th>Figma</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="icons/vuetify.png" width="55" height="55"/>
-    </td>
-    <td align="center">
-      <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="55" height="55"/>
-    </td>
-    <td align="center">
-      <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="55" height="55"/>
-    </td>
-  </tr>
-</table>
+<p align="center">🌱 Currently learning: <strong>Blockchain Smart Contracts</strong></p>
 
+---
 
-<h3 align="center">Programming Languages:</h3>
-<table align="center">
-  <tr>
-    <th>C</th>
-    <th>C++</th>
-    <th>Python</th>
-    <th>Java</th>
-    <th>Kotlin</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="55" height="55"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="55" height="55"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="55" height="55"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="55" height="55"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="55" height="55"/></td>
-  </tr>
-</table>
+## Selected projects
 
-<h3 align="center">Database Technologies:</h3>
-<table align="center">
-  <tr>
-    <th>Oracle</th>
-    <th>MySQL</th>
-    <th>SQLAlchemy</th>
-    <th>PostgreSQL</th>
-    <th>Supabase</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://www.sqlalchemy.org/img/sqla_logo.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" width="40" height="40"/></td>
-  </tr>
-</table>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**bobi**](https://github.com/weski17/bobi) | On-premise AI development partner: an agent with modes, approvals, checkpoints, MCP and COBOL/mainframe tools. Your code, your models, your network. | TypeScript |
+| [**tradingsystem**](https://github.com/weski17/tradingsystem) | Bachelor thesis: ML-based automated trading system for the gold market (XGBoost, 15-minute intraday, risk management). | Python · LaTeX |
+| [**skin-cancer-ai**](https://github.com/weski17/skin-cancer-ai) | CNNs that classify skin lesions (HAM10000, 7 classes) with TensorFlow. Student project, not a medical device. | Python · TensorFlow |
+| [**eyeTrack**](https://github.com/weski17/eyeTrack) | Real-time tracking in camera video: background subtraction, single- and multi-object tracking, and a small motion game. | C++ · OpenCV |
+| [**Image-processing**](https://github.com/weski17/Image-processing) | Histogram analysis, edge detection, circle detection and hand skeletonization. | Python · OpenCV |
 
-<h3 align="center">Cloud & DevOps Tools:</h3>
-<table align="center">
-  <tr>
-    <th>AWS</th>
-    <th>Azure</th>
-    <th>Docker</th>
-    <th>Docker Compose</th>
-    <th>Kubernetes</th>
-    <th>Jenkins</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="icons\amazon-web-services.webp" width="40" height="40"/></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40" height="40"/></td>
-  </tr>
-</table>
+---
 
-<h3 align="center">Testing, Monitoring & API Tools:</h3>
-<table align="center">
-  <tr>
-    <th>Postman</th>
-    <th>Pytest</th>
-    <th>Swagger</th>
-    <th>Grafana</th>
-    <th>Playwright</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://playwright.dev/img/playwright-logo.svg" width="40" height="40"/></td>
-  </tr>
-</table>
+## Tech stack
 
-<h3 align="center">Key Libraries and Frameworks:</h3>
-<table align="center">
-  <tr>
-    <th>FastAPI</th>
-    <th>Pydantic</th>
-    <th>bcrypt</th>
-    <th>paypalrestsdk</th>
-    <th>CCXT</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://fastapi.tiangolo.com/img/logo-margin/logo-teal.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://icons.iconarchive.com/icons/papirus-team/papirus-apps/512/python-icon.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://www.paypalobjects.com/webstatic/icon/pp258.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://cdn-icons-png.flaticon.com/512/825/825540.png" width="40" height="40"/></td>
-  </tr>
-  <tr>
-    <th>OpenCV</th>
-    <th>Pandas</th>
-    <th>Numpy</th>
-    <th>Selenium</th>
-    <th>JWT</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://github.com/devicons/devicon/blob/master/icons/opencv/opencv-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original-wordmark.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://github.com/devicons/devicon/blob/master/icons/selenium/selenium-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://github.com/devicons/devicon/blob/master/icons/json/json-original.svg" width="40" height="40"/></td>
-  </tr>
-  <tr>
-    <th>TensorFlow</th>
-    <th>PyTorch</th>
-    <th>Matplotlib</th>
-    <th>Scikit-learn</th>
-    <th>BeautifulSoup</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40" height="40"/></td>
-    <td align="center"><img src="icons\Matplotlib_icon.svg.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" height="40"/></td>
-    <td align="center"><img src="icons\beautifulsoup.svg" width="40" height="40"/></td>
-  </tr>
-  <tr>
-    <th>XGBoost</th>
-    <th>Optuna</th>
-    <th>Seaborn</th>
-    <th>LightGBM</th>
-    <th>TA-Lib</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/dmlc/dmlc.github.io/master/img/logo-m/xgboost.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/optuna/optuna/master/docs/image/optuna-logo.png" width="40" height="40"/></td>
-    <td align="center"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://lightgbm.readthedocs.io/en/latest/_images/LightGBM_logo_black_text.svg" width="40" height="40"/></td>
-    <td align="center"><img src="https://cdn-icons-png.flaticon.com/512/9672/9672495.png" width="40" height="40"/></td>
-  </tr>
-</table>
+**AI & Machine Learning**
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,pandas,numpy" alt="AI and ML" />
+</p>
 
-</div>
+XGBoost · LightGBM · Optuna · Seaborn · Matplotlib · TA-Lib · CCXT
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,cpp,c,html,css" alt="Languages" />
+</p>
+
+**Frontend & Design**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,react,nuxt,tailwind,figma" alt="Frontend" />
+</p>
+
+Vuetify
+
+**Backend & Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,mysql,supabase,oracle" alt="Backend" />
+</p>
+
+Pydantic · SQLAlchemy · JWT · bcrypt · Selenium · BeautifulSoup
+
+**Cloud, DevOps & Testing**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,grafana,postman,git,github" alt="Cloud and DevOps" />
+</p>
+
+Pytest · Playwright · Swagger
+
+**Operating systems**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows" alt="Operating systems" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=weski17&show_icons=true&hide_border=true&bg_color=00000000&title_color=2F4A3A&icon_color=B8963E&text_color=4A5A50&hide=contribs" alt="GitHub stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=weski17&layout=compact&hide_border=true&bg_color=00000000&title_color=2F4A3A&text_color=4A5A50&langs_count=6" alt="Top languages" height="150" />
+</p>
